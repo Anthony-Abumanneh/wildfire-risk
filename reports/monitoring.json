@@ -1,18 +1,11 @@
 {
-  "scored_forecasts": 35,
+  "scored_forecasts": 36,
   "reporting_lag_days": 14,
   "pooled_last_90": {
     "ign_recall@5%": 0.5507246376811594,
     "ign_recall@10%": 0.6376811594202898
   },
   "per_forecast": [
-    {
-      "valid_from": "2026-10-14",
-      "ignition_cells": 6,
-      "large_cells": 0,
-      "ign_hits@5%": 2,
-      "ign_hits@10%": 3
-    },
     {
       "valid_from": "2026-10-15",
       "ignition_cells": 7,
@@ -211,6 +204,13 @@
     },
     {
       "valid_from": "2026-11-13",
+      "ignition_cells": 0,
+      "large_cells": 0,
+      "ign_hits@5%": 0,
+      "ign_hits@10%": 0
+    },
+    {
+      "valid_from": "2026-11-14",
       "ignition_cells": 0,
       "large_cells": 0,
       "ign_hits@5%": 0,
