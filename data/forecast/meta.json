@@ -1,8 +1,8 @@
 {
-  "issued": "2026-12-29T21:04",
-  "valid_from": "2026-12-29",
-  "valid_to": "2027-01-04",
-  "observed_weather_through": "2026-12-27",
+  "issued": "2026-12-30T23:27",
+  "valid_from": "2026-12-30",
+  "valid_to": "2027-01-05",
+  "observed_weather_through": "2026-12-28",
   "model_versions": {
     "ign": "20261008",
     "large": "20261008",
